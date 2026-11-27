@@ -1,6 +1,6 @@
-# Billplain
+# Cleanbill
 
-Billplain is the Hack The Gap Problem Statement 03 demo. It reads text-based hospital bills in the browser and shows itemised charges, source pages, and questions to take to the billing desk.
+Cleanbill is the Hack The Gap Problem Statement 03 demo. It reads text-based hospital bills in the browser and shows itemised charges, source pages, and questions to take to the billing desk.
 
 ## Run locally
 

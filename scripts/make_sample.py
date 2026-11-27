@@ -1,4 +1,4 @@
-"""Generate Billplain's fictional sample and a distinct extraction test bill."""
+"""Generate Cleanbill's fictional sample and a distinct extraction test bill."""
 from datetime import datetime
 from pathlib import Path
 
