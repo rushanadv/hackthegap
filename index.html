@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F5F2EA" />
+    <meta name="description" content="Read your hospital bill charge by charge, privately in your browser." />
+    <title>Billplain | Your hospital bill, explained</title>
+    <script type="module" crossorigin src="/hackthegap/assets/index-ClGmBaKr.js"></script>
+    <link rel="stylesheet" crossorigin href="/hackthegap/assets/index-Dn-1Sq3U.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="masthead shell">
+        <button class="brand" type="button" data-home aria-label="Billplain home">
+          <span class="brand-icon" aria-hidden="true"></span>
+          <span>Billplain<span class="brand-stop">.</span></span>
+        </button>
+        <span class="privacy"><span class="privacy-icon" aria-hidden="true"></span>Private by design</span>
+      </header>
+      <main id="main" class="shell">
+        <section class="hero" id="upload-screen" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <h1 id="hero-title" tabindex="-1">Your hospital<br class="headline-break" /> <em>bill, explained.</em></h1>
+            <p>See what you were charged for and know what to ask the billing desk.</p>
+          </div>
+          <div class="tray" id="drop-zone">
+            <div class="tray-art" aria-hidden="true">
+              <span class="corner top-left"></span><span class="corner top-right"></span>
+              <span class="corner bottom-left"></span><span class="corner bottom-right"></span>
+              <div class="paper-stack">
+                <div class="paper paper-back"></div>
+                <div class="paper paper-middle"></div>
+                <div class="paper paper-front">
+                  <div class="paper-heading">
+                    <span class="hospital-mark">+</span>
+                    <div><strong>Cedar Grove Hospital</strong><span>Itemised hospital bill</span></div>
+                  </div>
+                  <div class="paper-reference"><span>Fictional bill</span><span>CG-10482</span></div>
+                  <div class="paper-ledger">
+                    <div class="paper-columns"><span>Description</span><span>Amount</span></div>
+                    <div><span>Private room rent</span><span>₹9,600.00</span></div>
+                    <div><span>Nursing charges</span><span>₹2,800.00</span></div>
+                    <div><span>Medical officer visit</span><span>₹900.00</span></div>
+                    <div class="paper-total"><span>Billed total</span><span>₹1,20,560.00</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tray-control">
+              <p class="drop-message" id="drop-message">Drag and drop your bill here</p>
+              <div class="upload-actions">
+                <button class="button button-primary" data-pick type="button" aria-describedby="file-requirements"><span class="upload-icon" aria-hidden="true"></span>Upload hospital bill</button>
+                <button class="button button-text sample-button" data-sample type="button">Try a sample bill<span class="sample-arrow" aria-hidden="true"></span></button>
+              </div>
+              <p class="file-note" id="file-requirements">Text-based PDF, up to 30 MB. Your file stays on this device.</p>
+              <div class="upload-feedback" id="upload-feedback"></div>
+            </div>
+          </div>
+        </section>
+        <section id="review-screen" aria-labelledby="review-title" hidden></section>
+      </main>
+      <footer class="footer shell">
+        <span>Hack The Gap <span class="footer-separator" aria-hidden="true">/</span> Problem Statement 03</span>
+      </footer>
+    </div>
+    <input id="file-input" type="file" accept=".pdf,application/pdf" hidden />
+    <dialog id="source-dialog" aria-labelledby="source-title"></dialog>
+    <div id="live-status" class="sr-only" role="status" aria-atomic="true"></div>
+  </body>
+</html>
